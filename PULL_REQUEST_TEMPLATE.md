@@ -21,11 +21,11 @@ Write "No deviations" when the implementation matches the issue.
 
 ## Verification
 
-| Check | Command or evidence | Result |
-|---|---|---|
-| Tests |  |  |
-| Lint or type checks |  |  |
-| Manual verification |  |  |
+| Check               | Command or evidence | Result |
+| ------------------- | ------------------- | ------ |
+| Tests               |                     |        |
+| Lint or type checks |                     |        |
+| Manual verification |                     |        |
 
 <!--
 Remove unused rows.
