@@ -35,7 +35,7 @@ Reference binding ADRs or specifications instead of copying them.
 
 <!-- List the behaviours, components or files this task may change. -->
 
-*
+- 
 
 ## Not included
 
@@ -44,7 +44,7 @@ Define nearby work that must not be added to this task.
 This section protects the task from scope expansion.
 -->
 
-*
+- 
 
 ## Acceptance criteria
 
@@ -96,5 +96,5 @@ Otherwise describe the required verification method and expected result.
 This is the verification plan; actual evidence belongs in the pull request.
 -->
 
-* Command or method:
-  Expected result:
+- **Command or method:** 
+- **Expected result:** 
