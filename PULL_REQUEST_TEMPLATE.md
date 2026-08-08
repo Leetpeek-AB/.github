@@ -3,6 +3,17 @@
 Closes #
 
 <!--
+Keep the line above and give it an issue number, or delete it.
+
+The keyword must be English — Closes, Fixes or Resolves — even when the rest
+of the description is written in another language. GitHub links the issue
+either way, but only closes it on a recognized keyword.
+
+It must appear in this description, not only in a commit message: repositories
+that squash-merge build the final commit from the pull request title and
+description. Note that `gh pr create --body` replaces this template in full,
+so the line has to be written back in by hand.
+
 What does this pull request deliver, and why?
 One or two sentences are usually enough.
 -->
